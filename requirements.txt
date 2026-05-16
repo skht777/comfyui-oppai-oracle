@@ -1,0 +1,5 @@
+# GPU (CUDA 12.x). For CPU-only environments, replace with: onnxruntime
+onnxruntime-gpu==1.23.2
+numpy>=1.26,<3
+Pillow>=10.3
+huggingface_hub>=0.25
