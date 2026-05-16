@@ -141,4 +141,3 @@ This node only uses the model weights (Apache 2.0) and re-implements
 - Reference implementation:
   [HF Space `app.py`](https://huggingface.co/spaces/Grio43/OppaiOracle/blob/main/app.py)
 - Inspired by [pythongosssss/ComfyUI-WD14-Tagger](https://github.com/pythongosssss/ComfyUI-WD14-Tagger)
-- Research notes (Japanese): [`context/OppaiOracle_調査メモ_2026-05.md`](context/OppaiOracle_調査メモ_2026-05.md)
